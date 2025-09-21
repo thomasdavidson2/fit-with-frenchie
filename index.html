@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="https://i.ibb.co/DPJKJ1Yr/fit-with-frenchie-logo-png.png" />
+    <link rel="apple-touch-icon" href="https://i.ibb.co/DPJKJ1Yr/fit-with-frenchie-logo-png.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fit with Frenchie | Personal Fitness Trainer</title>
+    <meta id="meta-description" name="description" content="Achieve your fitness goals with Fit with Frenchie. Offering one-on-one personal training, custom fitness plans, and nutritional guidance. Book a session today!">
+    <meta name="keywords" content="personal trainer, fitness coach, one-on-one training, custom fitness plans, nutritional guidance, Fit with Frenchie">
+    <link rel="canonical" href="https://fitwithfrenchie.example.com" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fitwithfrenchie.example.com/">
+    <meta property="og:title" content="Fit with Frenchie | Personal Fitness Trainer">
+    <meta property="og:description" content="Achieve your fitness goals with Fit with Frenchie. Offering one-on-one personal training, custom fitness plans, and nutritional guidance.">
+    <meta property="og:image" content="https://i.ibb.co/DPJKJ1Yr/fit-with-frenchie-logo-png.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://fitwithfrenchie.example.com/">
+    <meta property="twitter:title" content="Fit with Frenchie | Personal Fitness Trainer">
+    <meta property="twitter:description" content="Achieve your fitness goals with Fit with Frenchie. Offering one-on-one personal training, custom fitness plans, and nutritional guidance.">
+    <meta property="twitter:image" content="https://i.ibb.co/DPJKJ1Yr/fit-with-frenchie-logo-png.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              background: '#F9FAFF',
+              primary: {
+                DEFAULT: '#4F46E5', // Indigo 600
+                dark: '#4338CA', // Indigo 700
+              },
+              dark: '#111827',
+              'card-dark': '#1F2937',
+              'light-gray': '#F3F4F6',
+              'medium-gray': '#D1D5DB',
+              'text-main': '#1F2937',
+              'text-light': '#6B7280',
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            borderRadius: {
+              'xl': '1rem',
+              '2xl': '1.5rem',
+              '3xl': '2rem',
+            },
+            transitionTimingFunction: {
+             'out-expo': 'cubic-bezier(0.16, 1, 0.3, 1)',
+            },
+            keyframes: {
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              slideIn: {
+                '0%': { transform: 'translateX(-100%)' },
+                '100%': { transform: 'translateX(0)' },
+              },
+              'fill-bar': {
+                '0%': { transform: 'scaleY(0)' },
+                '100%': { transform: 'scaleY(1)' },
+              },
+              'fill-bar-x': {
+                '0%': { transform: 'scaleX(0)' },
+                '100%': { transform: 'scaleX(1)' },
+              },
+              'draw-line': {
+                'to': { 'stroke-dashoffset': '0' },
+              },
+            },
+            animation: {
+              'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+              'slide-in': 'slideIn 0.5s cubic-bezier(0.16, 1, 0.3, 1)',
+              'fill-bar': 'fill-bar 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+              'fill-bar-x': 'fill-bar-x 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+              'draw-line': 'draw-line 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1"
+  }
+}
+</script>
+<style>
+  .logo-glow {
+    filter: drop-shadow(0 0 8px rgba(79, 70, 229, 0.6));
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Fit with Frenchie",
+  "image": "https://i.ibb.co/DPJKJ1Yr/fit-with-frenchie-logo-png.png",
+  "description": "Personal fitness trainer offering one-on-one training, custom fitness plans, and nutritional guidance.",
+  "url": "https://fitwithfrenchie.example.com",
+  "telephone": "+15551234567",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "123 Fitness Ave",
+    "addressLocality": "Los Angeles",
+    "addressRegion": "CA",
+    "postalCode": "90001",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "06:00",
+      "closes": "20:00"
+    }
+  ],
+  "makesOffer": {
+    "@type": "Offer",
+    "itemOffered": {
+      "@type": "Service",
+      "name": "One-on-One Personal Training"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Frenchie",
+  "jobTitle": "Personal Trainer",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Fit with Frenchie"
+  },
+  "knowsAbout": ["Fitness", "Nutrition", "Strength Training", "Weight Loss"]
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-background">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
